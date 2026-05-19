@@ -3,7 +3,7 @@ import axios from "axios";
 
 const Leads = () => {
 
-  const API_URL = "http://localhost:5000/api/leads";
+  const API_URL = "https://future-fs-02-rpj3.onrender.com/api/leads";
 
   // Leads State
   const [leads, setLeads] = useState([]);
